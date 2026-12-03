@@ -1,0 +1,24 @@
+The software is available in two formats:
+
+    	JAVASIMULATION-1.0.tgz	(gzipped tar file, app. 460 KB)
+	JAVASIMULATION-1.0.sit	(Stuffit archive,  app. 700 KB)
+
+If a UNIX machine is used, download the software in the first format. 
+Next execute the following UNIX commands:
+
+	gzip -d JAVASIMULATION-1.0.tgz
+	tar xvf JAVASIMULATION-1.0.tar
+
+If a MacOS or a Windows machine is used, download the software in the second format. Next unstuff it with StuffIt Expander (freeware available at http://www.aladdinsys.com). 
+
+For further instructions, see the guides in the directory docs. 
+
+The docs folder contains the following documentation: 
+
+(1) javaSimulation_INSTALL.pdf, this installation guide
+
+(2) javaSimulation_GUIDE.pdf, a user guide to the javaSimulation package
+
+(3) javaCoroutine_GUIDE.pdf, a user guide to the javaCoroutine package
+
+(4) Report.pdf, a report that describes the implementation of the software. 

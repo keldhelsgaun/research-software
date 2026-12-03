@@ -1,0 +1,74 @@
+<html>
+
+	<head>
+		<meta http-equiv="content-type" content="text/html;charset=utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>CBack (Keld Helsgaun)</title>
+	</head>
+
+	<body bgcolor="white">
+		<table cool width="725" height="1093" border="0" cellpadding="0" cellspacing="0" gridx="16" showgridx usegridx gridy="16" showgridy usegridy bgcolor="white">
+			<tr height="1" cntrlrow>
+				<td width="1" height="1"><spacer type="block" width="1" height="1"></td>
+				<td width="32" height="1"><spacer type="block" width="32" height="1"></td>
+				<td width="656" height="1"><spacer type="block" width="656" height="1"></td>
+				<td width="36" height="1"><spacer type="block" width="36" height="1"></td>
+			</tr>
+			<tr height="48">
+				<td width="1" height="48"><spacer type="block" width="1" height="48"></td>
+				<td width="32" height="48"><spacer type="block" width="32" height="48"></td>
+				<td width="656" height="48"><spacer type="block" width="656" height="48"></td>
+				<td width="36" height="48"><spacer type="block" width="36" height="48"></td>
+			</tr>
+			<tr height="1044">
+				<td width="1" height="1044"><spacer type="block" width="1" height="1044"></td>
+				<td width="32" height="1044"><spacer type="block" width="32" height="1044"></td>
+				<td width="656" height="1044" colspan="1" rowspan="1" valign="top" align="left" xpos="32" content csheight="1042">
+					<center>
+						<font size="7" color="#006633"><b>CBack</b></font>
+						<p><b>Version 1.0 (August 1995)</b></p>
+						<p>&nbsp;</p>
+					</center>
+					<p>&nbsp;</p>
+					<p>Backtrack programming is such a powerful technique for problem solving that a number of languages, especially in the area of artificial intelligence, have built-in facilities for backtrack programming. CBack is a simple, but general tool for backtrack programming in the programming language C.</p>
+					<p>In addition to the usual depth-first search strategy, CBack provides for the more general heuristic best-first search strategy. The source code, shown in its full length, is entirely written in ANSI C and highly portable across diverse computer architectures and C compilers.</p>
+					<p>CBack has been described in the paper</p>
+					<blockquote>
+						<blockquote>
+							<p>K. Helsgaun,<br>
+							&quot;<a href="CBack-1.0/DOC/CBACK_PAPER.pdf">CBack: A Simple Tool for Backtrack Programming in C</a>&quot;,<br>
+							Softw. pract. exp., Vol. 25, No. 8, 1995 (pp. 905-934).</p>
+						</blockquote>
+					</blockquote>
+					<p>The kernel of CBack is the two functions Choice and Backtrack.<br>
+					<br>
+					Choice is used when a choice is to be made among a number of alternatives. Choice(N), where N is a positive integer denoting the number of alternatives, returns successive integer.<br>
+					<br>
+					A call of Backtrack causes the program to backtrack, that is to say, return to the most recent call of Choice which has not yet returned all its values. The state of the program is reestablished exactly as it was when Choice was called, and the next untried value is returned.</p>
+					<p>CBack was primarily designed for backtrack programming in C. However, it may also be used with programming languages that allows calls to external C functions.</p>
+					<p><b>Installation</b></p>
+					<p>CBack has been implemented in the programming language C. The is entirely written in ANSI C and portable across a number of computer platforms and C compilers.</p>
+					<p>The code can be downloaded in two formats</p>
+					<ol>
+						<li><a href="https://github.com/KeldHelsgaun/research-software/releases/download/CBack-1.0/CBack-1.0.tgz">CBack-1.0.tgz</a> (gzipped tar file, approximately 100 KB)
+						<li><a href="https://github.com/KeldHelsgaun/research-software/releases/download/CBack-1.0/CBack-1.0.sit">CBack-1.0.sit</a> (Stuffit archive, approximately 100 KB )
+					</ol>
+					<p>If a UNIX machine is used, download the software in the first format. Next execute the following UNIX commands:</p>
+					<ul>
+						<p><nobr>gzip -d CBack-1.0.tgz<br>
+						tar xvf CBack-1.0.tar<br>
+						</nobr></p>
+					</ul>
+					<p>If a MacOS or a Windows machine is used, download the software in the second format. Next unstuff it with Stuffit Expander&#153; (freeware available at <a href="http://www.aladdinsys.com">http://www.aladdinsys.com</a>).</p>
+					<p>The code is distributed for research use. The author reserves all rights to the code.</p>
+					<center>
+						<p>&nbsp;</p>
+						<p>[<a href="../">home</a>]</center>
+				</td>
+				<td width="36" height="1044"><spacer type="block" width="36" height="1044"></td>
+			</tr>
+		</table>
+	</body>
+
+</html>

@@ -1,0 +1,18 @@
+CBack a tool for backtrack programming in C.
+
+The code is distributed for research use. The author reserves all rights to the code.
+
+
+INSTRUCTIONS FOR INSTALLATION  (Version 1.0 - August 1995)
+
+The software is available in two formats:
+
+	CBack-1.0.tgz               (gzipped tar file, appr. 100 KB)
+	CBack-1.0.sit                (StuffIt archive,  appr. 100 KB )
+
+If a UNIX machine is used, download the software in the first format. Next execute the following UNIX commands:
+
+	gzip -d CBack-1.0.tgz
+	tar xvf CBack-1.0.tar
+
+If a MacOS or a Windows machine is used, download the software in the second format. Next unstuff it with StuffIt ExpanderÅ (freeware available at http://www.aladdinsys.com). 

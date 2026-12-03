@@ -1,0 +1,20 @@
+jDisco is a Java framework for combined discrete and continuous simulation. 
+
+The code is distributed for research use. The author reserves all rights to the code.
+
+
+INSTRUCTIONS FOR INSTALLATION:  (Version 1.1 - March 2004)
+
+The software is available in two formats:
+
+    	JDISCO-1.1.tgz		(gzipped tar file, approximately 470 KB)
+    	JDISCO-1.1.sitx		(StuffIt archive, approximately 400 KB)
+
+If a UNIX machine is used, download the software in the first format. 
+Next execute the following UNIX commands:
+
+   	gzip -d JDISCO-1.1.tgz
+  	tar xvf JDISCO-1.1.tar
+
+If a MacOS or a Windows machine is used, download the software in the second format. 
+Next unstuff it with Stuffit Expander™ (freeware available at http://www.aladdinsys.com). 

@@ -1,0 +1,6 @@
+echo tar cf $1.tar $1  
+tar cf $1.tar $1
+echo gzip $1.tar
+gzip $1.tar
+echo mv $1.tar.gz $1.tgz
+mv $1.tar.gz $1.tgz
